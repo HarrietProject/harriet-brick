@@ -1,5 +1,7 @@
-# harriet-brick
+# Harriet Brick
 
-The Brick is the cloud-side infrastructure layer of Harriet — the server components responsible for ingesting, storing, and exposing data collected from the field network.
+Brick is the proposed handheld role in the [Harriet communications platform](https://github.com/HarrietProject/Harriet). It is intended to keep local reference material available, let a person compose and save an authorized message offline, and use compatible connections as they become available. Essential local functions and messaging preparation require no cloud service.
 
-> **Status:** Early architecture phase. This repository is being actively scoped and designed. No production code yet.
+Brick and the Anchor base station are intended to share offline preparedness software. Device capabilities, available interfaces, and local policy determine which functions a particular installation can use.
+
+**Status:** Reference design. This repository contains an overview. A qualified device, supported installation, and field delivery remain open.
